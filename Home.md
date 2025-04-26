@@ -176,7 +176,7 @@ Level 2
 ```mermaid
 graph LR
     A["Azure SQL DB\n(CRM/Transaction Data)"] --> B[Azure Data Factory]
-    B --> C[Azure ML Studio<br>(RFM + K-Means)]
+    B --> C["Azure ML Studio\n(RFM + K-Means)"]
     C --> D[Static Segments]
     D --> E[Power BI<br>(Dashboard)]
     E --> F[Azure Logic Apps<br>(Batch Campaigns)]
@@ -417,7 +417,7 @@ graph LR
 ```
 5.2.4 Level 3 (Augmented) – Intelligent Document Processing - Modern OSS Stack
 ```mermaid
-graph LR
+    graph LR
     A[Apache NiFi] --> B[LlamaIndex]
     B --> C[LangChain<br>(LoRAs)]
     C --> D[Neo4j]
@@ -426,7 +426,7 @@ graph LR
 5.3 Level 4 (Autonomous) – Self-Learning Document Systems
 5.3.1 Level 4 (Autonomous) – Self-Learning Document Systems - Azure Stack
 ```mermaid
-graph LR
+    graph LR
     A[Microsoft Graph] --> B[Autogen Agents]
     B --> C[Semantic Kernel]
     C --> D[Auto-redlining]
@@ -434,7 +434,7 @@ graph LR
 ```
 5.3.2 Level 4 (Autonomous) – Self-Learning Document Systems - AWS Stack
 ```mermaid
-graph LR
+    graph LR
     A[Bedrock Agents] --> B[Amazon Q]
     B --> C[Auto-classification]
     C --> D[Lambda Step Functions]
@@ -461,7 +461,7 @@ graph LR
 <details>
 <summary>6. Optimization & Simulation</summary>
 ```mermaid
-graph LR
+    graph LR
     A[Business Problem] --> B{Model Type?}  
     B -->|Deterministic| C[Mathematical Optimization]  
     B -->|Probabilistic| D[Simulation]  
@@ -475,15 +475,14 @@ graph LR
     I --> J[Performance Monitoring]  
     J --> K[Model Retuning]  
     K --> B  
-
-
 ```
 </details>
+
 
 <details>
 <summary>7. Edge AI & IoT Analytics</summary>
 ```mermaid
-graph LR;
+    graph LR;
     A[Sensors] --> B{Is Urgent?}  
     B -->|Yes| C[Immediate Edge Processing]  
     B -->|No| D[Local Buffer]  
@@ -498,10 +497,12 @@ graph LR;
 ```
 </details>
 
+
+
 <details>
 <summary>8. Generative AI & Synthetic Data</summary>
 ```mermaid
-graph LR;
+    graph LR;
     A[Real Data] --> B[Privacy Scrubbing]  
     B --> C[Generative Model]  
     C --> D{Synthetic Output}  
