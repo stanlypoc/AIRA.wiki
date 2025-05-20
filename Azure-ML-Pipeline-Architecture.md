@@ -180,6 +180,4 @@ graph LR
 * Azure Monitor and Application Insights can be used for endpoint and job monitoring.
 * For production use cases, Azure DDoS Protection and Private Link should be configured.
 
----
 
-Let me know if you'd like this exported as a `.md` file or ready for direct upload to a GitHub wiki repo.
