@@ -1,63 +1,56 @@
-Got it! I'll integrate the **Data Science & Statistical Modeling Reference Architecture** as another core category alongside the other model types, maintaining a consistent structure. Here's the corrected version:
 
----
+# **AIRA Wiki: AI Reference Architectures**
 
-# **Welcome to the AIRA Wiki**  
+## **Core Content Sections**
 
-This wiki provides a curated collection of **ML Pipeline Architectures** for major cloud platforms and a **structured taxonomy of AI/ML models** with maturity benchmarks used by global enterprises.  
+### **1. Cloud ML Pipeline Architectures**
+Enterprise-ready blueprints for building scalable machine learning workflows across major cloud platforms. These architectures incorporate MLOps best practices for CI/CD, monitoring, and governance:
 
-## **Core Content Sections**  
+- [AWS ML Pipeline](https://github.com/stanlypoc/AIRA/wiki/AWS-ML-Pipeline-Architecture) - End-to-end architecture leveraging AWS SageMaker, Step Functions, and native AI services
+- [Azure ML Pipeline](https://github.com/stanlypoc/AIRA/wiki/Azure-ML-Pipeline-Architecture) - Microsoft Cloud implementation using Azure ML, Databricks, and Synapse integration  
+- [GCP ML Pipeline](https://github.com/stanlypoc/AIRA/wiki/GCP-ML-Pipeline-Architecture) - Google Cloud solution with Vertex AI, Kubeflow, and BigQuery ML components
 
-### **1. Cloud ML Pipeline Architectures**  
-Reference implementations for production-grade machine learning pipelines:  
-- [AWS ML Pipeline Architecture](https://github.com/stanlypoc/AIRA/wiki/AWS-ML-Pipeline-Architecture)  
-- [Azure ML Pipeline Architecture](https://github.com/stanlypoc/AIRA/wiki/Azure-ML-Pipeline-Architecture)  
-- [GCP ML Pipeline Architecture](https://github.com/stanlypoc/AIRA/wiki/GCP-ML-Pipeline-Architecture)  
-
-### **2. AI/ML Model Taxonomy (8 Categories)**  
-A maturity-based classification framework for AI/ML implementations:  
+### **2. AI Model Taxonomy (8 Categories)**
+Our comprehensive framework for classifying AI/ML implementations across the development lifecycle, with maturity benchmarks for enterprise adoption:
 
 1. **Business Intelligence Models**  
-   Predictive analytics & decision-support systems  
-   [Details →](https://github.com/stanlypoc/AIRA/wiki/BI-Models)  
+   Frameworks for converting data into actionable insights through dashboards, forecasting, and prescriptive analytics  
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/1.-Analytics-&-Business-Intelligence-(BI))
 
 2. **Data Science & Statistical Modeling**  
-   End-to-end analytical workflows  
-   [Details →](https://github.com/stanlypoc/AIRA/wiki/2.-Data-Science-&-Statistical-Modeling-Reference-Architecture)  
+   Foundational architectures for experimental design, hypothesis testing, and statistical inference workflows  
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/2.-Data-Science-&-Statistical-Modeling-Reference-Architecture)
 
 3. **Traditional Machine Learning**  
-   Regression, classification & ensemble methods  
-   [Details →](https://github.com/stanlypoc/AIRA/wiki/Traditional-ML-Models)  
+   Production patterns for regression, classification, and clustering algorithms in business applications  
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/3.-Traditional-Machine-Learning)
 
-4. **Deep Learning Models**  
-   Neural networks for structured/unstructured data  
-   [Details →](https://github.com/stanlypoc/AIRA/wiki/Deep-Learning-Models)  
+4. **Deep Learning Systems**  
+   Reference implementations for neural networks in computer vision, speech, and complex pattern recognition  
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/4.-Neural-Networks-&-Deep-Learning)
 
 5. **Reinforcement Learning**  
-   Autonomous systems & game AI  
-   [Details →](https://github.com/stanlypoc/AIRA/wiki/Reinforcement-Learning-Models)  
+   Architectures for autonomous systems, game AI, and adaptive control mechanisms  
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/5.--Reinforcement-Learning)
 
-5. **Natural Language Processing**  
-   Text analysis & generation systems  
-   [Details →](https://github.com/stanlypoc/AIRA/wiki/NLP-Models)  
-
-. **Computer Vision**  
-   Image/video understanding systems  
-   [Details →](https://github.com/stanlypoc/AIRA/wiki/Computer-Vision-Models)  
+6. **Time Series Analysis**  
+   Specialized frameworks for forecasting, anomaly detection, and temporal pattern recognition  
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/6.-Time-Series-(Advanced))
 
 7. **Generative AI**  
-   LLMs and content generation models  
-   [Details →](https://github.com/stanlypoc/AIRA/wiki/Generative-AI-Models)  
+   Production architectures for LLMs, diffusion models, and synthetic data generation systems  
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/7.-Generative-AI)
 
+8. **Agentic AI**  
+   Emerging patterns for autonomous AI agents with reasoning and decision-making capabilities  
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/8.-Agentic-AI-Reference-Architecture)
 
+## **Key Features**
+- **Standardized Architectures**: Battle-tested patterns from enterprise implementations
+- **Maturity Benchmarks**: Clear progression metrics for each AI category
+- **Production Focus**: Emphasis on deployable, maintainable systems
+- **Vendor-Neutral Guidance**: Adaptable across cloud providers and on-premise deployments
 
-## **Framework Benefits**  
-- **Teams:** Standardize model development practices  
-- **Leaders:** Assess organizational AI maturity  
-- **Architects:** Design scalable ML systems  
-
-🔹 **Contribution Welcome**  
-Suggest improvements via [GitHub Issues](https://github.com/stanlypoc/AIRA/issues)  
-
-**Advancing AI through shared knowledge**  
+[Contribute or suggest improvements →](https://github.com/stanlypoc/AIRA/issues)  
+*Join our community of AI architects and practitioners*
 
