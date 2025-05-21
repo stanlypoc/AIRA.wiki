@@ -1,107 +1,65 @@
-# Enterprise AI Reference Architectures  
-_Scalable blueprints for Enterprise AI
+# **Welcome to the AIRA Wiki**  
 
----
+This wiki is a curated collection of resources covering **Pipeline Architectures** for major cloud platforms and **battle-tested AI/ML architectures** used by global enterprises. It also provides a structured **categorization framework** for AI/ML models across different maturity levels, helping organizations assess their AI adoption journey.  
 
-## Overview  
-This repository features **battle-tested AI/ML architectures** implemented by global enterprises.  
+## **Categories**  
 
-<details>
-<summary><strong>Architecture Organization</strong></summary>
+### **1. Cloud Pipeline Architectures**  
+Explore best practices and reference architectures for building **ML pipelines** on leading cloud platforms. These guides cover key components, orchestration, automation, and MLOps integration:  
+- [AWS ML Pipeline Architecture](https://github.com/stanlypoc/AIRA/wiki/AWS-ML-Pipeline-Architecture)  
+- [Azure ML Pipeline Architecture](https://github.com/stanlypoc/AIRA/wiki/Azure-ML-Pipeline-Architecture)  
+- [GCP ML Pipeline Architecture](https://github.com/stanlypoc/AIRA/wiki/GCP-ML-Pipeline-Architecture)  
 
-### By Capability Maturity  
-**Level 2 — Assisted**  
-- Rule-based automation  
-- Scheduled batch processing  
-- Static models requiring manual updates  
-- **Example:** Basic fraud detection systems  
+### **2. AI/ML Model Categorization & Maturity Levels**  
+This framework organizes AI/ML models into **8 key categories**, each with defined **maturity stages**—ranging from experimental prototypes to enterprise-grade deployments. The maturity levels help teams benchmark their progress and plan their AI roadmap effectively.  
 
-**Level 3 — Augmented**  
-- AI-human collaboration workflows  
-- Real-time APIs and streaming data pipelines  
-- LLM-enhanced decision support  
-- **Example:** Dynamic pricing engines  
+#### **Categories of AI/ML Models**  
+1. **Business Intelligence (BI) Models**  
+   - Covers predictive analytics, reporting automation, and decision-support systems.  
+   - Maturity levels span from basic dashboards to real-time AI-driven insights.  
+   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/BI-Models)  
 
-**Level 4 — Autonomous**  
-- Self-optimizing AI agents  
-- Generative AI models  
-- Closed-loop learning systems  
-- **Example:** Fully automated supply chain agents  
-</details>
+2. **Traditional Machine Learning Models**  
+   - Includes regression, classification, clustering, and ensemble methods.  
+   - Maturity ranges from ad-hoc scripts to automated, scalable ML workflows.  
+   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/Traditional-ML-Models)  
 
-<details>
-<summary><strong>By Business Function</strong></summary>
+3. **Deep Learning Models**  
+   - Focuses on neural networks for structured and unstructured data.  
+   - Maturity evolves from research prototypes to optimized production models.  
+   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/Deep-Learning-Models)  
 
-### Core Analytics  
-- **BI & Descriptive Analytics**: Dashboards, operational reporting  
-- **Predictive Analytics**: Forecasting, risk modeling  
+4. **Reinforcement Learning Models**  
+   - Applied in robotics, gaming, and autonomous systems.  
+   - Maturity progresses from simulated environments to real-world deployment.  
+   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/Reinforcement-Learning-Models)  
 
-### Customer Experience  
-- **Segmentation & Personalization**: Targeted marketing, recommendations  
-- **Generative AI**: Synthetic data generation, content creation  
+5. **Natural Language Processing (NLP) Models**  
+   - Includes text classification, translation, and generative AI.  
+   - Maturity levels track accuracy, scalability, and multilingual support.  
+   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/NLP-Models)  
 
-### Operations  
-- **Anomaly Detection**: Fraud prevention, system monitoring  
-- **Optimization**: Resource planning, routing algorithms  
+6. **Computer Vision Models**  
+   - Covers object detection, image segmentation, and video analytics.  
+   - Maturity ranges from proof-of-concepts to edge-optimized deployments.  
+   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/Computer-Vision-Models)  
 
-### Specialized AI  
-- **NLP & Document AI**: Contract analysis, semantic search, chatbots  
-- **Edge AI**: IoT integration, real-time local processing  
-</details>
+7. **Generative AI Models**  
+   - Includes LLMs, diffusion models, and synthetic data generation.  
+   - Maturity levels assess creativity, controllability, and ethical alignment.  
+   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/Generative-AI-Models)  
 
-<details>
-<summary><strong>Getting Started</strong></summary>
+8. **Edge AI Models**  
+   - Deploys lightweight AI on IoT and mobile devices.  
+   - Maturity tracks latency optimization and offline capabilities.  
+   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/Edge-AI-Models)  
 
-1. **Define Your Use Case**  
-   - "We need document processing with human-in-the-loop review" → NLP Level 2  
-   - "We want autonomous customer service agents" → Level 4  
+## **Why This Framework Matters**  
+- **For Engineers & Architects:** Accelerate pipeline design with proven cloud patterns.  
+- **For Enterprises:** Gauge AI maturity and align investments with business goals.  
+- **For Practitioners:** Classify models systematically and identify growth areas.  
 
-2. **Select Your Tech Stack**  
-   - Cloud providers (AWS, Azure, GCP)  
-   - Open-source solutions as applicable  
+🔹 **Contribute or Suggest Improvements:**  
+This is a living documentation—feedback is welcome! [Open an issue](https://github.com/stanlypoc/AIRA/issues) or submit a pull request to collaborate.  
 
-3. **Implement Incrementally**  
-   - Begin with Level 2 foundations  
-   - Gradually scale to higher maturity levels  
-</details>
-
-<details>
-<summary><strong>Featured Architectures</strong></summary>
-
-### Predictive Analytics  
-- Level 2: Batch forecasting models  
-- Level 3: Real-time prediction APIs  
-- Level 4: Self-adjusting forecasting agents  
-
-### Customer Segmentation  
-- Level 2: RFM-based customer clustering  
-- Level 3: Hyper-personalized vector embeddings  
-- Level 4: Autonomous targeting systems  
-
-### Document AI  
-- Level 2: Template-driven extraction  
-- Level 3: LLM-augmented document understanding  
-- Level 4: Self-learning document agents  
-</details>
-
-<details>
-<summary><strong>Why This Works</strong></summary>
-
-- **Clear maturity roadmap** to scale AI initiatives  
-- **Avoids vendor lock-in** via multi-platform compatibility  
-- **Field-proven designs** informed by case studies, including:  
-  - Danske Bank (Financial Services)  
-  - Philips (Healthcare)  
-  - Tesco (Retail)  
-</details>
-
----
-
-### Next Steps  
-- [Explore BI & Analytics Architectures →](link)  
-- [Compare Cloud vs. OSS Stacks →](link)  
-- [Contribute Your Implementation →](link)  
-
-*"These architectures enabled Enterprises to cut AI deployment time by 60% through reusable patterns."*  
-— *AI Reference Architecture, london*
-
+**Let’s build the future of AI, one Model at a time.** 🚀
