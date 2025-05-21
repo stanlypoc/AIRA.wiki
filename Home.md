@@ -17,12 +17,12 @@ This framework organizes AI/ML models into **8 key categories**, each with defin
 1. **Business Intelligence (BI) Models**  
    - Covers predictive analytics, reporting automation, and decision-support systems.  
    - Maturity levels span from basic dashboards to real-time AI-driven insights.  
-   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/BI-Models)  
+   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/1.-Analytics-&-Business-Intelligence-(BI))  
 
 2. **Traditional Machine Learning Models**  
    - Includes regression, classification, clustering, and ensemble methods.  
    - Maturity ranges from ad-hoc scripts to automated, scalable ML workflows.  
-   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/Traditional-ML-Models)  
+   - [Read more →](https://github.com/stanlypoc/AIRA/wiki/2.-Data-Science-&-Statistical-Modeling-Reference-Architecture)  
 
 3. **Deep Learning Models**  
    - Focuses on neural networks for structured and unstructured data.  
