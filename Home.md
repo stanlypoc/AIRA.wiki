@@ -13,37 +13,42 @@ Enterprise-ready blueprints for building scalable machine learning workflows acr
 ### **2. AI Model Reference Architecture (8 Categories)**
 Our comprehensive framework for classifying AI/ML implementations across the development lifecycle, with maturity benchmarks for enterprise adoption:
 
-1. **Business Intelligence Models**  
-   Frameworks for converting data into actionable insights through dashboards, forecasting, and prescriptive analytics  
-   [Explore →](https://github.com/stanlypoc/AIRA/wiki/1.-Analytics-&-Business-Intelligence-(BI))
 
-2. **Data Science & Statistical Modeling**  
-   Foundational architectures for experimental design, hypothesis testing, and statistical inference workflows  
-   [Explore →](https://github.com/stanlypoc/AIRA/wiki/2.-Data-Science-&-Statistical-Modeling-Reference-Architecture)
-
-3. **Traditional Machine Learning**  
+1. **Traditional Machine Learning**  
    Production patterns for regression, classification, and clustering algorithms in business applications  
-   [Explore →](https://github.com/stanlypoc/AIRA/wiki/3.-Traditional-Machine-Learning)
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/1.-Traditional-Machine-Learning-Reference-Architecture)
 
-4. **Deep Learning Systems**  
+2. **Deep Learning Systems**  
    Reference implementations for neural networks in computer vision, speech, and complex pattern recognition  
-   [Explore →](https://github.com/stanlypoc/AIRA/wiki/4.-Neural-Networks-&-Deep-Learning)
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/2.-Neural-Networks-&-Deep-Learning-Reference-Architecture)
 
-5. **Reinforcement Learning**  
+3. **Reinforcement Learning**  
    Architectures for autonomous systems, game AI, and adaptive control mechanisms  
-   [Explore →](https://github.com/stanlypoc/AIRA/wiki/5.--Reinforcement-Learning)
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/3.-Reinforcement-Learning-Reference-Architecture)
 
-6. **Time Series Analysis**  
+4. **Time Series Analysis**  
    Specialized frameworks for forecasting, anomaly detection, and temporal pattern recognition  
-   [Explore →](https://github.com/stanlypoc/AIRA/wiki/6.-Time-Series-(Advanced))
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/4.-Advanced-Time-Series-Reference-Architecture)
 
-7. **Generative AI**  
+5. **Generative AI**  
    Production architectures for LLMs, diffusion models, and synthetic data generation systems  
-   [Explore →](https://github.com/stanlypoc/AIRA/wiki/7.-Generative-AI)
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/5.-Generative-AI-Reference-Architecture)
 
-8. **Agentic AI**  
+6. **Agentic AI**  
    Emerging patterns for autonomous AI agents with reasoning and decision-making capabilities  
-   [Explore →](https://github.com/stanlypoc/AIRA/wiki/8.-Agentic-AI-Reference-Architecture)
+   [Explore →](https://github.com/stanlypoc/AIRA/wiki/6.-Agentic-AI-Reference-Architecture)
+
+
+7. 
+[Explore →](https://github.com/stanlypoc/AIRA/wiki/7.-AI-Infrastructure-&-Emerging-Tech-Reference-Architecture)
+
+8. 
+[Explore →](https://github.com/stanlypoc/AIRA/wiki/8.-Computer-Vision-Reference-Architecture)
+9. 
+[Explore →](https://github.com/stanlypoc/AIRA/wiki/9.-Speech-Audio-Processing)
+10. 
+[Explore →](https://github.com/stanlypoc/AIRA/wiki/10.-Multimodal-AI-Reference-Architecture)
+
 
 ## **Key Features**
 - **Standardized Architectures**: Battle-tested patterns from enterprise implementations
