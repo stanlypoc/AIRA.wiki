@@ -10,7 +10,7 @@ Enterprise-ready blueprints for building scalable machine learning workflows acr
 - [Azure ML Pipeline](https://github.com/stanlypoc/AIRA/wiki/Azure-ML-Pipeline-Architecture) - Microsoft Cloud implementation using Azure ML, Databricks, and Synapse integration  
 - [GCP ML Pipeline](https://github.com/stanlypoc/AIRA/wiki/GCP-ML-Pipeline-Architecture) - Google Cloud solution with Vertex AI, Kubeflow, and BigQuery ML components
 
-### **2. AI Model Taxonomy (8 Categories)**
+### **2. AI Model Reference Architecture (8 Categories)**
 Our comprehensive framework for classifying AI/ML implementations across the development lifecycle, with maturity benchmarks for enterprise adoption:
 
 1. **Business Intelligence Models**  
