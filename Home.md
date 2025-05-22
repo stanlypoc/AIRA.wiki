@@ -40,14 +40,18 @@ Our comprehensive framework for classifying AI/ML implementations across the dev
 
 
 7. **AI Infrastructure & Emerging Tech**
+
 Explore the foundational and advanced design patterns that power enterprise-grade computer vision systems. This reference architecture covers critical components such as data ingestion, preprocessing, model training, deployment strategies, edge-cloud orchestration, and privacy-aware governance. Whether you're building image classification pipelines, object detection models, or real-time video analytics solutions, this guide offers a modular and scalable blueprint for successful implementation.
 [Explore →](https://github.com/stanlypoc/AIRA/wiki/7.-AI-Infrastructure-&-Emerging-Tech-Reference-Architecture)
 
-8. ** Computer Vision**
+8. **Computer Vision**
+
 Discover how modern enterprises are designing, deploying, and scaling Computer Vision systems using modular, cloud-ready architectures. This reference blueprint covers everything from image ingestion and preprocessing to model training, inference pipelines, and ethical deployment considerations. Whether you're working with object detection, medical imaging, or real-time video analytics, this guide offers a structured and future-proof approach.
+
 [Explore →](https://github.com/stanlypoc/AIRA/wiki/8.-Computer-Vision-Reference-Architecture)
 
 9. **Speech Audio Processing**
+
 Explore the foundational elements of voice-driven AI, including real-time transcription, advanced audio analytics, and acoustic signal processing. This section delves into architecture patterns, best practices, and scalable pipeline design for cutting-edge applications such as:
 ✅ Speech Recognition – Accurately transcribe spoken language in real-time.
 ✅ Speaker Identification – Differentiate and recognize individual voices with precision.
