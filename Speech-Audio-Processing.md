@@ -192,11 +192,16 @@ Here is a clear and tailored set of **Architecture Principles for Speech/Audio P
 
 ## 3. Architecture by Technology Level
 ### 3.1 Level 2 (Basic)
-**Definition**: Single-model pipelines with manual scaling  
+**Definition**: Single-purpose pipelines for speech-to-text or text-to-speech with static resource allocation. Designed for low-volume, non-critical workloads.
 
 **Key Traits**:  
 - CPU-bound processing  
 - Flask/FastAPI serving  
+
+Example Use Cases:
+
+Internal call center analytics
+Offline podcast transcription
 
 **Logical Architecture**:  
 ```mermaid
@@ -220,7 +225,11 @@ graph LR
 ---
 
 ### 3.2 Level 3 (Advanced)
-**Definition**: Multi-model ensembles with auto-scaling  
+**Definition**: Real-time multimodal pipelines with dynamic model orchestration and enterprise-grade SLAs.
+
+Example Use Cases:
+Live broadcast captioning
+Fraud detection in voice banking
 
 **Logical Architecture**:  
 ```mermaid
@@ -241,11 +250,15 @@ graph LR
 ---
 
 ### 3.3 Level 4 (Autonomous)
-**Definition**: Self-optimizing audio pipelines  
+**Definition**: Self-optimizing audio intelligence with closed-loop learning and zero-touch operations. 
 
 **Key Traits**:  
 - Reinforcement Learning for model selection  
 - Zero-trust security  
+
+Example Use Cases:
+Defense-grade voice authentication
+Metaverse spatial audio synthesis
 
 **Logical Architecture**:  
 ```mermaid
