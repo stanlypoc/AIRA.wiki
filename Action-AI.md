@@ -17,31 +17,31 @@
 Diagram
 ```mermaid
 flowchart TD
-    subgraph Data_Layer
-        A[Vector DB\n(Pinecone/Weaviate)] --> B[API Gateway\n(Kong/AWS)]
-        C[Task Metadata\n(PostgreSQL)]
+    subgraph Data_Layer["Data Layer"]
+        A["Vector DB (Pinecone/Weaviate)"]-->B["API Gateway (Kong/AWS)"]
+        C["Task Metadata (PostgreSQL)"]
     end
 
-    subgraph Model_Layer
-        D[LLM Core\n(GPT-4/Claude)] --> E[Memory Module\n(LangChain)]
-        F[Feedback Analyzer]
+    subgraph Model_Layer["Model Layer"]
+        D["LLM Core (GPT-4/Claude)"]-->E["Memory Module (LangChain)"]
+        F["Feedback Analyzer"]
     end
 
-    subgraph Orchestration
-        G[Agent Scheduler\n(Airflow)] --> H[Task Queue\n(RabbitMQ)]
-        I[Human-in-the-Loop]
+    subgraph Orchestration["Orchestration"]
+        G["Agent Scheduler (Airflow)"]-->H["Task Queue (RabbitMQ)"]
+        I["Human-in-the-Loop"]
     end
 
-    subgraph Application
-        J[REST API\n(FastAPI)] --> K[UI Dashboard\n(Streamlit)]
-        L[Slack/Teams Bot]
+    subgraph Application["Application"]
+        J["REST API (FastAPI)"]-->K["UI Dashboard (Streamlit)"]
+        L["Slack/Teams Bot"]
     end
 
-    A --> D
-    B --> J
-    D --> G
-    F --> I
-    H --> J
+    A-->D
+    B-->J
+    D-->G
+    F-->I
+    H-->J
 ```
 ### **2. AutoGen (Multi-Agent Collaboration)**  
 **Use Case**: AI teams working collaboratively  
@@ -70,7 +70,34 @@ flowchart TD
   - **DevOps Dashboard** (Grafana) + **CLI Tool**  
 
 ---
+```mermaid
+flowchart TD
+    subgraph Data_Layer["Data Layer"]
+        A["Code Repository (GitHub)"]-->B["API Docs (Swagger/OpenAPI)"]
+        C["Dependency Graph (Neo4j)"]
+    end
 
+    subgraph Model_Layer["Model Layer"]
+        D["Code LLM (GPT-4/CodeLlama)"]-->E["Code Validator (SonarQube)"]
+        F["Security Scanner (Semgrep)"]
+    end
+
+    subgraph Orchestration["Orchestration"]
+        G["CI/CD Pipeline (GitHub Actions)"]-->H["Auto-Deployer (Terraform)"]
+        I["Error Feedback Loop"]
+    end
+
+    subgraph Application["Application Layer"]
+        J["CLI Interface"]-->K["VSCode Plugin"]
+        L["PR Review Dashboard"]
+    end
+
+    A-->D
+    B-->E
+    D-->G
+    F-->I
+    H-->L
+```
 ## **Robotics & Embodied AI Reference Architectures**  
 
 ### **4. Tesla Optimus (Humanoid Robots)**  
@@ -86,6 +113,34 @@ flowchart TD
   - **Real-Time Control Interface** (Custom Tesla OS)  
 
 ---
+```mermaid
+flowchart TD
+    subgraph Data_Layer["Data Layer"]
+        A["Sensor Fusion DB (TimescaleDB)"]-->B["Edge Compute (NVIDIA Jetson)"]
+        C["3D Maps (USD Format)"]
+    end
+
+    subgraph Model_Layer["Model Layer"]
+        D["Motion Planner (PyTorch RL)"]-->E["Vision Model (ViT)"]
+        F["Grasping Controller"]
+    end
+
+    subgraph Orchestration["Orchestration"]
+        G["ROS 2 (Robot OS)"]-->H["Fleet Manager"]
+        I["Safety Monitor"]
+    end
+
+    subgraph Application["Application"]
+        J["Real-Time Control UI (Tesla OS)"]-->K["Maintenance Alerts"]
+        L["Over-the-Air Updates"]
+    end
+
+    A-->D
+    B-->G
+    E-->J
+    F-->I
+    H-->L
+```
 
 ### **5. RT-2 (Vision-Language-Action Models)**  
 **Use Case**: Robotics with natural language commands  
@@ -116,6 +171,33 @@ flowchart TD
   - **Driver UI** (React) + **Fleet Analytics** (Tableau)  
 
 ---
+```mermaid
+flowchart TD
+    subgraph Data_Layer["Data Layer"]
+        A["Sensor Data Lake (Iceberg)"]-->B["HD Maps (GeoJSON)"]
+        C["Telemetry Stream (Kafka)"]
+    end
+
+    subgraph Model_Layer["Model Layer"]
+        D["Perception Stack (HydraNet)"]-->E["Path Planner (PyTorch)"]
+        F["Traffic Predictor"]
+    end
+
+    subgraph Orchestration["Orchestration"]
+        G["Real-Time Inference (TensorRT)"]-->H["OTA Update System"]
+        I["Fail-Safe Controller"]
+    end
+
+    subgraph Application["Application"]
+        J["Driver UI (React)"]-->K["Fleet Analytics (Tableau)"]
+        L["Emergency API"]
+    end
+
+    A-->D
+    B-->E
+    F-->G
+    I-->L
+```
 
 ### **7. Darktrace Antigena (AI Cybersecurity Agents)**  
 **Use Case**: Autonomous threat response  
@@ -146,9 +228,63 @@ flowchart TD
    - **APIs** (FastAPI, GraphQL)  
 
 ---
+Samsung "Neon 2.0" (Emotional AI Companion)
+```mermaid
+flowchart TD
+    subgraph Data_Layer["Data Layer"]
+        A["User Behavior DB (MongoDB)"]-->B["Emotion Corpus (Multimodal)"]
+        C["Conversation History (Vector DB)"]
+    end
 
-### **Visualization**  
-For a **diagram format**, refer to:  
-- [AIRA’s Multimodal Architecture](https://github.com/stanlypoc/AIRA/wiki/10.-Multimodal-AI-Reference-Architecture) but replace layers with the components above.  
+    subgraph Model_Layer["Model Layer"]
+        D["LLM Core (GPT-5)"]-->E["Emotion Classifier (PyTorch)"]
+        F["Micro-Expression Analyzer"]
+    end
 
-Would you like **detailed diagrams** (e.g., AWS/GCP deployment templates) for any of these?
+    subgraph Orchestration["Orchestration"]
+        G["Dialog Manager (Rasa)"]-->H["Ethics Guardrails"]
+        I["Persona Consistency Engine"]
+    end
+
+    subgraph Application["Application Layer"]
+        J["Holographic Display"]-->K["Mobile App Sync"]
+        L["API for Smart Home"]
+    end
+
+    A-->E
+    B-->F
+    D-->G
+    I-->J
+    H-->L
+```
+
+ Medtronic "AI Surgeon" (Future Robotics)
+
+```mermaid
+flowchart TD
+    subgraph Data_Layer["Data Layer"]
+        A["Patient Records (FHIR)"]-->B["Real-Time Sensor Stream (ROS 2)"]
+        C["Surgical Atlas (3D Volumes)"]
+    end
+
+    subgraph Model_Layer["Model Layer"]
+        D["Vision Model (MONAI)"]-->E["Haptic Feedback RL"]
+        F["Procedural Knowledge Graph"]
+    end
+
+    subgraph Orchestration["Orchestration"]
+        G["Robotic Control (dVRK)"]-->H["Emergency Stop System"]
+        I["Surgeon Override Interface"]
+    end
+
+    subgraph Application["Application Layer"]
+        J["AR Surgical HUD"]-->K["Operational Analytics"]
+        L["FDA Compliance Logger"]
+    end
+
+    A-->D
+    B-->G
+    E-->I
+    F-->J
+    H-->L
+```
